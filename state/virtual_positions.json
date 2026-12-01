@@ -1355,6 +1355,54 @@
       "buy_time": "2026-11-27T11:00:00+03:00",
       "buy_price": 101.8,
       "status": "OPEN_VIRTUAL"
+    },
+    "ARTMS": {
+      "symbol": "ARTMS",
+      "buy_time": "2026-12-01T09:00:00+03:00",
+      "buy_price": 22.34,
+      "status": "OPEN_VIRTUAL"
+    },
+    "BERA": {
+      "symbol": "BERA",
+      "buy_time": "2026-12-01T09:00:00+03:00",
+      "buy_price": 9.55,
+      "status": "OPEN_VIRTUAL"
+    },
+    "DUNYH": {
+      "symbol": "DUNYH",
+      "buy_time": "2026-12-01T09:00:00+03:00",
+      "buy_price": 14.95,
+      "status": "OPEN_VIRTUAL"
+    },
+    "MARMR": {
+      "symbol": "MARMR",
+      "buy_time": "2026-12-01T09:00:00+03:00",
+      "buy_price": 1.14,
+      "status": "OPEN_VIRTUAL"
+    },
+    "MNDTR": {
+      "symbol": "MNDTR",
+      "buy_time": "2026-12-01T09:00:00+03:00",
+      "buy_price": 2.92,
+      "status": "OPEN_VIRTUAL"
+    },
+    "POLHO": {
+      "symbol": "POLHO",
+      "buy_time": "2026-12-01T09:00:00+03:00",
+      "buy_price": 14.08,
+      "status": "OPEN_VIRTUAL"
+    },
+    "PSGYO": {
+      "symbol": "PSGYO",
+      "buy_time": "2026-12-01T09:00:00+03:00",
+      "buy_price": 1.29,
+      "status": "OPEN_VIRTUAL"
+    },
+    "SUMAS": {
+      "symbol": "SUMAS",
+      "buy_time": "2026-12-01T09:00:00+03:00",
+      "buy_price": 154.9,
+      "status": "OPEN_VIRTUAL"
     }
   }
 }

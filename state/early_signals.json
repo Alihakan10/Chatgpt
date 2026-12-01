@@ -5278,5 +5278,174 @@
     "close": 101.8,
     "status": "VIRTUAL_ONLY",
     "first_seen_utc": "2026-11-27T09:31:14.287596+00:00"
+  },
+  "ACSEL|2026-12-01T09:00:00+03:00": {
+    "symbol": "ACSEL",
+    "time": "2026-12-01T09:00:00+03:00",
+    "close": 77.0,
+    "status": "VIRTUAL_ONLY",
+    "first_seen_utc": "2026-12-01T07:42:12.436454+00:00"
+  },
+  "ARTMS|2026-12-01T09:00:00+03:00": {
+    "symbol": "ARTMS",
+    "time": "2026-12-01T09:00:00+03:00",
+    "close": 22.34,
+    "status": "VIRTUAL_ONLY",
+    "first_seen_utc": "2026-12-01T07:42:12.436466+00:00"
+  },
+  "ASTOR|2026-12-01T09:00:00+03:00": {
+    "symbol": "ASTOR",
+    "time": "2026-12-01T09:00:00+03:00",
+    "close": 164.8,
+    "status": "VIRTUAL_ONLY",
+    "first_seen_utc": "2026-12-01T07:42:12.436470+00:00"
+  },
+  "BERA|2026-12-01T09:00:00+03:00": {
+    "symbol": "BERA",
+    "time": "2026-12-01T09:00:00+03:00",
+    "close": 9.55,
+    "status": "VIRTUAL_ONLY",
+    "first_seen_utc": "2026-12-01T07:42:12.436472+00:00"
+  },
+  "DOHOL|2026-12-01T09:00:00+03:00": {
+    "symbol": "DOHOL",
+    "time": "2026-12-01T09:00:00+03:00",
+    "close": 15.46,
+    "status": "VIRTUAL_ONLY",
+    "first_seen_utc": "2026-12-01T07:42:12.436474+00:00"
+  },
+  "DUNYH|2026-12-01T09:00:00+03:00": {
+    "symbol": "DUNYH",
+    "time": "2026-12-01T09:00:00+03:00",
+    "close": 14.95,
+    "status": "VIRTUAL_ONLY",
+    "first_seen_utc": "2026-12-01T07:42:12.436477+00:00"
+  },
+  "GARAN|2026-12-01T09:00:00+03:00": {
+    "symbol": "GARAN",
+    "time": "2026-12-01T09:00:00+03:00",
+    "close": 141.8,
+    "status": "VIRTUAL_ONLY",
+    "first_seen_utc": "2026-12-01T07:42:12.436479+00:00"
+  },
+  "LMKDC|2026-12-01T09:00:00+03:00": {
+    "symbol": "LMKDC",
+    "time": "2026-12-01T09:00:00+03:00",
+    "close": 20.68,
+    "status": "VIRTUAL_ONLY",
+    "first_seen_utc": "2026-12-01T07:42:12.436481+00:00"
+  },
+  "MARMR|2026-12-01T09:00:00+03:00": {
+    "symbol": "MARMR",
+    "time": "2026-12-01T09:00:00+03:00",
+    "close": 1.14,
+    "status": "VIRTUAL_ONLY",
+    "first_seen_utc": "2026-12-01T07:42:12.436483+00:00"
+  },
+  "MEDTR|2026-12-01T09:00:00+03:00": {
+    "symbol": "MEDTR",
+    "time": "2026-12-01T09:00:00+03:00",
+    "close": 17.25,
+    "status": "VIRTUAL_ONLY",
+    "first_seen_utc": "2026-12-01T07:42:12.436485+00:00"
+  },
+  "MNDTR|2026-12-01T09:00:00+03:00": {
+    "symbol": "MNDTR",
+    "time": "2026-12-01T09:00:00+03:00",
+    "close": 2.92,
+    "status": "VIRTUAL_ONLY",
+    "first_seen_utc": "2026-12-01T07:42:12.436487+00:00"
+  },
+  "POLHO|2026-12-01T09:00:00+03:00": {
+    "symbol": "POLHO",
+    "time": "2026-12-01T09:00:00+03:00",
+    "close": 14.08,
+    "status": "VIRTUAL_ONLY",
+    "first_seen_utc": "2026-12-01T07:42:12.436489+00:00"
+  },
+  "PSGYO|2026-12-01T09:00:00+03:00": {
+    "symbol": "PSGYO",
+    "time": "2026-12-01T09:00:00+03:00",
+    "close": 1.29,
+    "status": "VIRTUAL_ONLY",
+    "first_seen_utc": "2026-12-01T07:42:12.436491+00:00"
+  },
+  "SUMAS|2026-12-01T09:00:00+03:00": {
+    "symbol": "SUMAS",
+    "time": "2026-12-01T09:00:00+03:00",
+    "close": 154.9,
+    "status": "VIRTUAL_ONLY",
+    "first_seen_utc": "2026-12-01T07:42:12.436493+00:00"
+  },
+  "TUKAS|2026-12-01T09:00:00+03:00": {
+    "symbol": "TUKAS",
+    "time": "2026-12-01T09:00:00+03:00",
+    "close": 1.86,
+    "status": "VIRTUAL_ONLY",
+    "first_seen_utc": "2026-12-01T07:42:12.436495+00:00"
+  },
+  "ARTMS|BUY|2026-12-01T09:00:00+03:00": {
+    "symbol": "ARTMS",
+    "side": "BUY",
+    "time": "2026-12-01T09:00:00+03:00",
+    "close": 22.34,
+    "status": "VIRTUAL_ONLY",
+    "first_seen_utc": "2026-12-01T07:42:12.440237+00:00"
+  },
+  "BERA|BUY|2026-12-01T09:00:00+03:00": {
+    "symbol": "BERA",
+    "side": "BUY",
+    "time": "2026-12-01T09:00:00+03:00",
+    "close": 9.55,
+    "status": "VIRTUAL_ONLY",
+    "first_seen_utc": "2026-12-01T07:42:12.440247+00:00"
+  },
+  "DUNYH|BUY|2026-12-01T09:00:00+03:00": {
+    "symbol": "DUNYH",
+    "side": "BUY",
+    "time": "2026-12-01T09:00:00+03:00",
+    "close": 14.95,
+    "status": "VIRTUAL_ONLY",
+    "first_seen_utc": "2026-12-01T07:42:12.440250+00:00"
+  },
+  "MARMR|BUY|2026-12-01T09:00:00+03:00": {
+    "symbol": "MARMR",
+    "side": "BUY",
+    "time": "2026-12-01T09:00:00+03:00",
+    "close": 1.14,
+    "status": "VIRTUAL_ONLY",
+    "first_seen_utc": "2026-12-01T07:42:12.440253+00:00"
+  },
+  "MNDTR|BUY|2026-12-01T09:00:00+03:00": {
+    "symbol": "MNDTR",
+    "side": "BUY",
+    "time": "2026-12-01T09:00:00+03:00",
+    "close": 2.92,
+    "status": "VIRTUAL_ONLY",
+    "first_seen_utc": "2026-12-01T07:42:12.440256+00:00"
+  },
+  "POLHO|BUY|2026-12-01T09:00:00+03:00": {
+    "symbol": "POLHO",
+    "side": "BUY",
+    "time": "2026-12-01T09:00:00+03:00",
+    "close": 14.08,
+    "status": "VIRTUAL_ONLY",
+    "first_seen_utc": "2026-12-01T07:42:12.440258+00:00"
+  },
+  "PSGYO|BUY|2026-12-01T09:00:00+03:00": {
+    "symbol": "PSGYO",
+    "side": "BUY",
+    "time": "2026-12-01T09:00:00+03:00",
+    "close": 1.29,
+    "status": "VIRTUAL_ONLY",
+    "first_seen_utc": "2026-12-01T07:42:12.440261+00:00"
+  },
+  "SUMAS|BUY|2026-12-01T09:00:00+03:00": {
+    "symbol": "SUMAS",
+    "side": "BUY",
+    "time": "2026-12-01T09:00:00+03:00",
+    "close": 154.9,
+    "status": "VIRTUAL_ONLY",
+    "first_seen_utc": "2026-12-01T07:42:12.440263+00:00"
   }
 }
